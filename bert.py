@@ -10,7 +10,7 @@ tokenizer = AutoTokenizer.from_pretrained(
 )
 model = AutoModelForSequenceClassification.from_pretrained(
     "/home/yxb/.cache/modelscope/hub/models/google-bert/bert-base-chinese",
-    num_labels=2  # 情感分析是二分类
+    num_labels=2  
 )
 
 # 加载数据集
